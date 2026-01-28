@@ -32,7 +32,3 @@ python -m http.server 8000
 - Location: Bengaluru, India
 - LinkedIn: [linkedin.com/in/sahil-prashar](https://www.linkedin.com/in/sahil-prashar/)
 
----
-
-**Last Updated**: January 28, 2026
-
